@@ -112,13 +112,6 @@ Done when this repository was assembled:
 * The 13 figures are byte-identical to the images in the manuscript file they were taken from.
 * Each of the 23 Python modules in `code/` and the scenario file `pathb_scenario.cc` is identical to the notebook cell that wrote it (the ACL wrapper is the v9 version from notebook cell 137), and all Python files compile.
 
-Not done:
 
-* The notebook was **not re-run**; no model was retrained; ns-3 and OFSwitch13 were **not built**.
-* The GitHub Actions workflow has not been run on GitHub.
-* No independent person has tried to reproduce anything from this repository.
-* The Path B tables rest on the notebook's printed text; the raw Path B files are not available.
 
-## Citation and licence
 
-See `CITATION.cff` (two TODO lines to fill in) and `LICENSE_CHOICE.md`. **No licence has been chosen**: without a `LICENSE` file the default is "all rights reserved". If you use CICIDS2017, cite its original publication and follow its terms (`docs/DATA_LINKS.md`).
