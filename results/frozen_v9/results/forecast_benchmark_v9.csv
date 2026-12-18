@@ -1,0 +1,1081 @@
+traffic,scale,scenario,seed,forecaster,mape
+iid,50,normal,1901,persistence,44.17620965724176
+iid,50,normal,1901,moving average (10),33.15277470917404
+iid,50,normal,1901,running mean,31.919705420924572
+iid,50,normal,1901,LSTM (iid-trained),33.146766196573445
+iid,50,normal,1901,LSTM (temporal-trained),35.78481616954874
+iid,50,normal,1901,LSTM (real-trained),47.59487073218892
+iid,50,normal,1902,persistence,44.22666022445077
+iid,50,normal,1902,moving average (10),34.25998966079967
+iid,50,normal,1902,running mean,32.57271109718102
+iid,50,normal,1902,LSTM (iid-trained),34.26078324548467
+iid,50,normal,1902,LSTM (temporal-trained),36.80057320110569
+iid,50,normal,1902,LSTM (real-trained),48.96437663462348
+iid,50,normal,1903,persistence,43.75013417508987
+iid,50,normal,1903,moving average (10),33.71780729536626
+iid,50,normal,1903,running mean,33.52966101491235
+iid,50,normal,1903,LSTM (iid-trained),33.75205355584412
+iid,50,normal,1903,LSTM (temporal-trained),36.80089559588594
+iid,50,normal,1903,LSTM (real-trained),49.02145118573916
+iid,50,normal,1904,persistence,46.116887590757194
+iid,50,normal,1904,moving average (10),34.689222562969505
+iid,50,normal,1904,running mean,32.49913378123035
+iid,50,normal,1904,LSTM (iid-trained),34.67434124325525
+iid,50,normal,1904,LSTM (temporal-trained),37.13452974892602
+iid,50,normal,1904,LSTM (real-trained),49.340932277457384
+iid,50,normal,1905,persistence,45.825168620629874
+iid,50,normal,1905,moving average (10),34.43299224461036
+iid,50,normal,1905,running mean,34.0037151381843
+iid,50,normal,1905,LSTM (iid-trained),34.43742853238644
+iid,50,normal,1905,LSTM (temporal-trained),37.18150537690412
+iid,50,normal,1905,LSTM (real-trained),49.648132741306924
+iid,50,critical_health,1901,persistence,44.17618355285671
+iid,50,critical_health,1901,moving average (10),33.152770206124835
+iid,50,critical_health,1901,running mean,31.9196917038678
+iid,50,critical_health,1901,LSTM (iid-trained),33.146763240721754
+iid,50,critical_health,1901,LSTM (temporal-trained),35.784804125621086
+iid,50,critical_health,1901,LSTM (real-trained),47.594848216759665
+iid,50,critical_health,1902,persistence,44.22656612379733
+iid,50,critical_health,1902,moving average (10),34.25992625452906
+iid,50,critical_health,1902,running mean,32.57264262636239
+iid,50,critical_health,1902,LSTM (iid-trained),34.26071949666124
+iid,50,critical_health,1902,LSTM (temporal-trained),36.80051244187249
+iid,50,critical_health,1902,LSTM (real-trained),48.96430896969141
+iid,50,critical_health,1903,persistence,43.75013417508987
+iid,50,critical_health,1903,moving average (10),33.71780729536626
+iid,50,critical_health,1903,running mean,33.52966101491234
+iid,50,critical_health,1903,LSTM (iid-trained),33.75205284614825
+iid,50,critical_health,1903,LSTM (temporal-trained),36.80089526438703
+iid,50,critical_health,1903,LSTM (real-trained),49.02145205590237
+iid,50,critical_health,1904,persistence,46.116887590757194
+iid,50,critical_health,1904,moving average (10),34.6892225629695
+iid,50,critical_health,1904,running mean,32.49913378123036
+iid,50,critical_health,1904,LSTM (iid-trained),34.67434141882265
+iid,50,critical_health,1904,LSTM (temporal-trained),37.134529645042505
+iid,50,critical_health,1904,LSTM (real-trained),49.34093222805384
+iid,50,critical_health,1905,persistence,45.82507880864363
+iid,50,critical_health,1905,moving average (10),34.43293327319465
+iid,50,critical_health,1905,running mean,34.003642530194455
+iid,50,critical_health,1905,LSTM (iid-trained),34.43736939877443
+iid,50,critical_health,1905,LSTM (temporal-trained),37.1814407265374
+iid,50,critical_health,1905,LSTM (real-trained),49.64807346680284
+iid,50,ddos,1901,persistence,44.67844676905463
+iid,50,ddos,1901,moving average (10),34.68718269684856
+iid,50,ddos,1901,running mean,33.542349778627504
+iid,50,ddos,1901,LSTM (iid-trained),34.67764885369702
+iid,50,ddos,1901,LSTM (temporal-trained),37.074922063683346
+iid,50,ddos,1901,LSTM (real-trained),49.2303134569037
+iid,50,ddos,1902,persistence,47.67887939856261
+iid,50,ddos,1902,moving average (10),35.716326843100724
+iid,50,ddos,1902,running mean,34.55768131180957
+iid,50,ddos,1902,LSTM (iid-trained),35.70666444355581
+iid,50,ddos,1902,LSTM (temporal-trained),38.612816765535946
+iid,50,ddos,1902,LSTM (real-trained),50.45515024360644
+iid,50,ddos,1903,persistence,47.906672243681925
+iid,50,ddos,1903,moving average (10),37.03656653130326
+iid,50,ddos,1903,running mean,35.58693899640087
+iid,50,ddos,1903,LSTM (iid-trained),37.03319407032751
+iid,50,ddos,1903,LSTM (temporal-trained),39.44803473831557
+iid,50,ddos,1903,LSTM (real-trained),51.054788915675275
+iid,50,ddos,1904,persistence,46.11809529940727
+iid,50,ddos,1904,moving average (10),34.66764201560943
+iid,50,ddos,1904,running mean,34.24838060770989
+iid,50,ddos,1904,LSTM (iid-trained),34.68659622061134
+iid,50,ddos,1904,LSTM (temporal-trained),38.01060590837281
+iid,50,ddos,1904,LSTM (real-trained),49.616710538936736
+iid,50,ddos,1905,persistence,45.90344066330807
+iid,50,ddos,1905,moving average (10),35.886534413999954
+iid,50,ddos,1905,running mean,34.76520842951073
+iid,50,ddos,1905,LSTM (iid-trained),35.89750648267282
+iid,50,ddos,1905,LSTM (temporal-trained),38.35853583354825
+iid,50,ddos,1905,LSTM (real-trained),51.29727273746941
+iid,100,normal,1901,persistence,29.776028787066622
+iid,100,normal,1901,moving average (10),22.345409555569493
+iid,100,normal,1901,running mean,21.800165684379184
+iid,100,normal,1901,LSTM (iid-trained),22.34428856365477
+iid,100,normal,1901,LSTM (temporal-trained),24.0625026964407
+iid,100,normal,1901,LSTM (real-trained),39.08514249196637
+iid,100,normal,1902,persistence,28.428803413190764
+iid,100,normal,1902,moving average (10),21.3329693633017
+iid,100,normal,1902,running mean,20.28872940312972
+iid,100,normal,1902,LSTM (iid-trained),21.34704153317485
+iid,100,normal,1902,LSTM (temporal-trained),23.136167154590996
+iid,100,normal,1902,LSTM (real-trained),38.88385339367858
+iid,100,normal,1903,persistence,29.245998575422057
+iid,100,normal,1903,moving average (10),22.174708468442397
+iid,100,normal,1903,running mean,21.595303484932078
+iid,100,normal,1903,LSTM (iid-trained),22.171119378746003
+iid,100,normal,1903,LSTM (temporal-trained),23.664591541067782
+iid,100,normal,1903,LSTM (real-trained),39.042373818872285
+iid,100,normal,1904,persistence,27.830053428825064
+iid,100,normal,1904,moving average (10),20.727383538605846
+iid,100,normal,1904,running mean,19.761966903456116
+iid,100,normal,1904,LSTM (iid-trained),20.740380388631184
+iid,100,normal,1904,LSTM (temporal-trained),22.55309351657137
+iid,100,normal,1904,LSTM (real-trained),38.283323764721644
+iid,100,normal,1905,persistence,29.973572136287412
+iid,100,normal,1905,moving average (10),22.615540974013253
+iid,100,normal,1905,running mean,21.742729204432575
+iid,100,normal,1905,LSTM (iid-trained),22.621593126523965
+iid,100,normal,1905,LSTM (temporal-trained),24.260777186054767
+iid,100,normal,1905,LSTM (real-trained),38.91265691124624
+iid,100,critical_health,1901,persistence,29.776023350693364
+iid,100,critical_health,1901,moving average (10),22.345410159438167
+iid,100,critical_health,1901,running mean,21.80016080967814
+iid,100,critical_health,1901,LSTM (iid-trained),22.344290483418025
+iid,100,critical_health,1901,LSTM (temporal-trained),24.062504773065204
+iid,100,critical_health,1901,LSTM (real-trained),39.08511510629026
+iid,100,critical_health,1902,persistence,28.428714691982677
+iid,100,critical_health,1902,moving average (10),21.332939218593253
+iid,100,critical_health,1902,running mean,20.288673189253483
+iid,100,critical_health,1902,LSTM (iid-trained),21.347010265228416
+iid,100,critical_health,1902,LSTM (temporal-trained),23.136140900082893
+iid,100,critical_health,1902,LSTM (real-trained),38.883822857533836
+iid,100,critical_health,1903,persistence,29.246024866459976
+iid,100,critical_health,1903,moving average (10),22.174713460808924
+iid,100,critical_health,1903,running mean,21.595328623886854
+iid,100,critical_health,1903,LSTM (iid-trained),22.171124602181578
+iid,100,critical_health,1903,LSTM (temporal-trained),23.664598643108967
+iid,100,critical_health,1903,LSTM (real-trained),39.042375991492996
+iid,100,critical_health,1904,persistence,27.83009929141046
+iid,100,critical_health,1904,moving average (10),20.727410878033876
+iid,100,critical_health,1904,running mean,19.76199352629009
+iid,100,critical_health,1904,LSTM (iid-trained),20.74040480822166
+iid,100,critical_health,1904,LSTM (temporal-trained),22.55311569013357
+iid,100,critical_health,1904,LSTM (real-trained),38.283323652609354
+iid,100,critical_health,1905,persistence,29.973585063336255
+iid,100,critical_health,1905,moving average (10),22.615539949601906
+iid,100,critical_health,1905,running mean,21.742692388332163
+iid,100,critical_health,1905,LSTM (iid-trained),22.6215930558509
+iid,100,critical_health,1905,LSTM (temporal-trained),24.260788048886496
+iid,100,critical_health,1905,LSTM (real-trained),38.912648017587905
+iid,100,ddos,1901,persistence,29.065893196403792
+iid,100,ddos,1901,moving average (10),22.25355046667034
+iid,100,ddos,1901,running mean,21.222254623026238
+iid,100,ddos,1901,LSTM (iid-trained),22.272511066459916
+iid,100,ddos,1901,LSTM (temporal-trained),23.898713690830647
+iid,100,ddos,1901,LSTM (real-trained),39.08090337812651
+iid,100,ddos,1902,persistence,29.42193678024001
+iid,100,ddos,1902,moving average (10),22.46421364607352
+iid,100,ddos,1902,running mean,21.530161670488248
+iid,100,ddos,1902,LSTM (iid-trained),22.4592816042308
+iid,100,ddos,1902,LSTM (temporal-trained),23.90209507195264
+iid,100,ddos,1902,LSTM (real-trained),39.4525434711992
+iid,100,ddos,1903,persistence,31.54248089257535
+iid,100,ddos,1903,moving average (10),22.8594235526318
+iid,100,ddos,1903,running mean,22.27746388517296
+iid,100,ddos,1903,LSTM (iid-trained),22.88802216869119
+iid,100,ddos,1903,LSTM (temporal-trained),25.350952645621987
+iid,100,ddos,1903,LSTM (real-trained),39.17278646045618
+iid,100,ddos,1904,persistence,27.766238582205688
+iid,100,ddos,1904,moving average (10),21.542707740368662
+iid,100,ddos,1904,running mean,20.68616563102906
+iid,100,ddos,1904,LSTM (iid-trained),21.538122159463903
+iid,100,ddos,1904,LSTM (temporal-trained),22.66893780476804
+iid,100,ddos,1904,LSTM (real-trained),38.1761716037769
+iid,100,ddos,1905,persistence,32.84753539493653
+iid,100,ddos,1905,moving average (10),24.565795000583396
+iid,100,ddos,1905,running mean,23.238429539337723
+iid,100,ddos,1905,LSTM (iid-trained),24.586431967039093
+iid,100,ddos,1905,LSTM (temporal-trained),26.735031423197082
+iid,100,ddos,1905,LSTM (real-trained),40.0758335522369
+iid,200,normal,1901,persistence,19.93629506814131
+iid,200,normal,1901,moving average (10),14.67130995267275
+iid,200,normal,1901,running mean,14.112552392257486
+iid,200,normal,1901,LSTM (iid-trained),14.671581254048421
+iid,200,normal,1901,LSTM (temporal-trained),15.813695052055902
+iid,200,normal,1901,LSTM (real-trained),35.0587615497129
+iid,200,normal,1902,persistence,19.530662278016315
+iid,200,normal,1902,moving average (10),14.430960087415382
+iid,200,normal,1902,running mean,13.709689538692862
+iid,200,normal,1902,LSTM (iid-trained),14.450043688578361
+iid,200,normal,1902,LSTM (temporal-trained),15.746870766964335
+iid,200,normal,1902,LSTM (real-trained),34.8476418023584
+iid,200,normal,1903,persistence,19.995072429042857
+iid,200,normal,1903,moving average (10),15.447136649897178
+iid,200,normal,1903,running mean,14.800346532483314
+iid,200,normal,1903,LSTM (iid-trained),15.44766035932376
+iid,200,normal,1903,LSTM (temporal-trained),16.417395877116064
+iid,200,normal,1903,LSTM (real-trained),35.18014943434359
+iid,200,normal,1904,persistence,18.87924694523293
+iid,200,normal,1904,moving average (10),14.181237122416226
+iid,200,normal,1904,running mean,13.355728818359413
+iid,200,normal,1904,LSTM (iid-trained),14.20374276739454
+iid,200,normal,1904,LSTM (temporal-trained),15.414277430968603
+iid,200,normal,1904,LSTM (real-trained),35.04096571960629
+iid,200,normal,1905,persistence,19.6359387746633
+iid,200,normal,1905,moving average (10),14.877504881087148
+iid,200,normal,1905,running mean,14.195745629236715
+iid,200,normal,1905,LSTM (iid-trained),14.891696446902461
+iid,200,normal,1905,LSTM (temporal-trained),16.123519510711454
+iid,200,normal,1905,LSTM (real-trained),35.03268988329053
+iid,200,critical_health,1901,persistence,19.936323001337836
+iid,200,critical_health,1901,moving average (10),14.671310470684757
+iid,200,critical_health,1901,running mean,14.112575649953484
+iid,200,critical_health,1901,LSTM (iid-trained),14.671581863485518
+iid,200,critical_health,1901,LSTM (temporal-trained),15.813710618698906
+iid,200,critical_health,1901,LSTM (real-trained),35.05876640190489
+iid,200,critical_health,1902,persistence,19.530657683812393
+iid,200,critical_health,1902,moving average (10),14.430949601740647
+iid,200,critical_health,1902,running mean,13.70967766786277
+iid,200,critical_health,1902,LSTM (iid-trained),14.45003315005477
+iid,200,critical_health,1902,LSTM (temporal-trained),15.746887314325544
+iid,200,critical_health,1902,LSTM (real-trained),34.84763409684749
+iid,200,critical_health,1903,persistence,19.99506462570707
+iid,200,critical_health,1903,moving average (10),15.447139943436941
+iid,200,critical_health,1903,running mean,14.800341837675221
+iid,200,critical_health,1903,LSTM (iid-trained),15.447663602357983
+iid,200,critical_health,1903,LSTM (temporal-trained),16.41740383357857
+iid,200,critical_health,1903,LSTM (real-trained),35.18014831190286
+iid,200,critical_health,1904,persistence,18.87927752765095
+iid,200,critical_health,1904,moving average (10),14.181236700560737
+iid,200,critical_health,1904,running mean,13.355735448007794
+iid,200,critical_health,1904,LSTM (iid-trained),14.203742458144749
+iid,200,critical_health,1904,LSTM (temporal-trained),15.414291068538905
+iid,200,critical_health,1904,LSTM (real-trained),35.04096206046218
+iid,200,critical_health,1905,persistence,19.635982633101566
+iid,200,critical_health,1905,moving average (10),14.877534879671664
+iid,200,critical_health,1905,running mean,14.195756793128764
+iid,200,critical_health,1905,LSTM (iid-trained),14.89172561307075
+iid,200,critical_health,1905,LSTM (temporal-trained),16.123550949313753
+iid,200,critical_health,1905,LSTM (real-trained),35.0326881423879
+iid,200,ddos,1901,persistence,19.61355212561533
+iid,200,ddos,1901,moving average (10),14.452839712773008
+iid,200,ddos,1901,running mean,13.61695885057183
+iid,200,ddos,1901,LSTM (iid-trained),14.465991410789467
+iid,200,ddos,1901,LSTM (temporal-trained),15.863217718249684
+iid,200,ddos,1901,LSTM (real-trained),34.78001854165221
+iid,200,ddos,1902,persistence,19.808657942866418
+iid,200,ddos,1902,moving average (10),14.876629076103063
+iid,200,ddos,1902,running mean,14.298805752983265
+iid,200,ddos,1902,LSTM (iid-trained),14.8952137221418
+iid,200,ddos,1902,LSTM (temporal-trained),15.951635528036528
+iid,200,ddos,1902,LSTM (real-trained),34.82115463127431
+iid,200,ddos,1903,persistence,20.295933652749486
+iid,200,ddos,1903,moving average (10),15.19136267007655
+iid,200,ddos,1903,running mean,14.844344531971338
+iid,200,ddos,1903,LSTM (iid-trained),15.210434735782826
+iid,200,ddos,1903,LSTM (temporal-trained),16.520654809698193
+iid,200,ddos,1903,LSTM (real-trained),35.272681189916135
+iid,200,ddos,1904,persistence,20.71723638977462
+iid,200,ddos,1904,moving average (10),15.25289119524283
+iid,200,ddos,1904,running mean,14.525132250477244
+iid,200,ddos,1904,LSTM (iid-trained),15.260860265977158
+iid,200,ddos,1904,LSTM (temporal-trained),16.43409080387048
+iid,200,ddos,1904,LSTM (real-trained),35.03612559153349
+iid,200,ddos,1905,persistence,20.523966532455297
+iid,200,ddos,1905,moving average (10),15.312331238572211
+iid,200,ddos,1905,running mean,14.537345915444517
+iid,200,ddos,1905,LSTM (iid-trained),15.32232898904592
+iid,200,ddos,1905,LSTM (temporal-trained),16.678091983735964
+iid,200,ddos,1905,LSTM (real-trained),35.00346247835733
+iid,400,normal,1901,persistence,13.023140721188103
+iid,400,normal,1901,moving average (10),9.878300915229572
+iid,400,normal,1901,running mean,9.452689088467778
+iid,400,normal,1901,LSTM (iid-trained),9.883479376639864
+iid,400,normal,1901,LSTM (temporal-trained),10.52661417572746
+iid,400,normal,1901,LSTM (real-trained),33.8112578403943
+iid,400,normal,1902,persistence,13.490971293115791
+iid,400,normal,1902,moving average (10),9.829411992038082
+iid,400,normal,1902,running mean,9.424369881465013
+iid,400,normal,1902,LSTM (iid-trained),9.833615732092579
+iid,400,normal,1902,LSTM (temporal-trained),10.636922911123172
+iid,400,normal,1902,LSTM (real-trained),33.80893443040406
+iid,400,normal,1903,persistence,13.709766043503905
+iid,400,normal,1903,moving average (10),10.64491007081575
+iid,400,normal,1903,running mean,10.204078509696512
+iid,400,normal,1903,LSTM (iid-trained),10.664328547023585
+iid,400,normal,1903,LSTM (temporal-trained),11.354900846706439
+iid,400,normal,1903,LSTM (real-trained),34.013420012522204
+iid,400,normal,1904,persistence,13.436590042155172
+iid,400,normal,1904,moving average (10),9.975651784434945
+iid,400,normal,1904,running mean,9.539920876093277
+iid,400,normal,1904,LSTM (iid-trained),9.983364955332855
+iid,400,normal,1904,LSTM (temporal-trained),10.900134093632987
+iid,400,normal,1904,LSTM (real-trained),33.85745572005838
+iid,400,normal,1905,persistence,13.6990383311329
+iid,400,normal,1905,moving average (10),10.445466326743949
+iid,400,normal,1905,running mean,9.892475088633198
+iid,400,normal,1905,LSTM (iid-trained),10.455841390502082
+iid,400,normal,1905,LSTM (temporal-trained),11.108900090848694
+iid,400,normal,1905,LSTM (real-trained),33.96923239589179
+iid,400,critical_health,1901,persistence,13.023113670543681
+iid,400,critical_health,1901,moving average (10),9.878289721523213
+iid,400,critical_health,1901,running mean,9.452679502235908
+iid,400,critical_health,1901,LSTM (iid-trained),9.883468789933861
+iid,400,critical_health,1901,LSTM (temporal-trained),10.526591840021245
+iid,400,critical_health,1901,LSTM (real-trained),33.811257673598945
+iid,400,critical_health,1902,persistence,13.490987560762873
+iid,400,critical_health,1902,moving average (10),9.829423132067024
+iid,400,critical_health,1902,running mean,9.424365013884293
+iid,400,critical_health,1902,LSTM (iid-trained),9.83362674603705
+iid,400,critical_health,1902,LSTM (temporal-trained),10.636931648356134
+iid,400,critical_health,1902,LSTM (real-trained),33.80893339578853
+iid,400,critical_health,1903,persistence,13.709754535242984
+iid,400,critical_health,1903,moving average (10),10.644901013721048
+iid,400,critical_health,1903,running mean,10.204070361692914
+iid,400,critical_health,1903,LSTM (iid-trained),10.664318726773473
+iid,400,critical_health,1903,LSTM (temporal-trained),11.354889157857867
+iid,400,critical_health,1903,LSTM (real-trained),34.01341513612348
+iid,400,critical_health,1904,persistence,13.436596129504741
+iid,400,critical_health,1904,moving average (10),9.975636206376844
+iid,400,critical_health,1904,running mean,9.539900766183516
+iid,400,critical_health,1904,LSTM (iid-trained),9.983349586180172
+iid,400,critical_health,1904,LSTM (temporal-trained),10.900120114176804
+iid,400,critical_health,1904,LSTM (real-trained),33.857447503575365
+iid,400,critical_health,1905,persistence,13.699036844541293
+iid,400,critical_health,1905,moving average (10),10.445466661984598
+iid,400,critical_health,1905,running mean,9.892473173372805
+iid,400,critical_health,1905,LSTM (iid-trained),10.45584252513353
+iid,400,critical_health,1905,LSTM (temporal-trained),11.108890254245866
+iid,400,critical_health,1905,LSTM (real-trained),33.96923135752239
+iid,400,ddos,1901,persistence,14.114969778048996
+iid,400,ddos,1901,moving average (10),10.504766365976247
+iid,400,ddos,1901,running mean,10.057337101164137
+iid,400,ddos,1901,LSTM (iid-trained),10.5179016285324
+iid,400,ddos,1901,LSTM (temporal-trained),11.501220743414187
+iid,400,ddos,1901,LSTM (real-trained),33.9392650608909
+iid,400,ddos,1902,persistence,14.116889639070374
+iid,400,ddos,1902,moving average (10),10.316319065955652
+iid,400,ddos,1902,running mean,9.83883145488504
+iid,400,ddos,1902,LSTM (iid-trained),10.317311210981634
+iid,400,ddos,1902,LSTM (temporal-trained),11.060929448219008
+iid,400,ddos,1902,LSTM (real-trained),33.962334377488126
+iid,400,ddos,1903,persistence,15.336791040329622
+iid,400,ddos,1903,moving average (10),11.272132393248418
+iid,400,ddos,1903,running mean,10.988271351432845
+iid,400,ddos,1903,LSTM (iid-trained),11.29368239917124
+iid,400,ddos,1903,LSTM (temporal-trained),12.482100268426247
+iid,400,ddos,1903,LSTM (real-trained),34.07708268417534
+iid,400,ddos,1904,persistence,13.414676964097296
+iid,400,ddos,1904,moving average (10),10.081195709791436
+iid,400,ddos,1904,running mean,9.65372031085751
+iid,400,ddos,1904,LSTM (iid-trained),10.096678698312566
+iid,400,ddos,1904,LSTM (temporal-trained),10.962479248984243
+iid,400,ddos,1904,LSTM (real-trained),33.9789589928667
+iid,400,ddos,1905,persistence,14.806851615366842
+iid,400,ddos,1905,moving average (10),10.74593663377137
+iid,400,ddos,1905,running mean,10.330605238008179
+iid,400,ddos,1905,LSTM (iid-trained),10.758036959643315
+iid,400,ddos,1905,LSTM (temporal-trained),11.79725662794564
+iid,400,ddos,1905,LSTM (real-trained),34.03839541274434
+temporal,50,normal,1901,persistence,43.12352198092279
+temporal,50,normal,1901,moving average (10),42.447426125066364
+temporal,50,normal,1901,running mean,57.18139493943478
+temporal,50,normal,1901,LSTM (iid-trained),42.25517032080766
+temporal,50,normal,1901,LSTM (temporal-trained),38.37857065105005
+temporal,50,normal,1901,LSTM (real-trained),55.497774994078156
+temporal,50,normal,1902,persistence,43.675837160540254
+temporal,50,normal,1902,moving average (10),43.58613497196313
+temporal,50,normal,1902,running mean,54.784559519125445
+temporal,50,normal,1902,LSTM (iid-trained),43.4262875951041
+temporal,50,normal,1902,LSTM (temporal-trained),39.73276864341233
+temporal,50,normal,1902,LSTM (real-trained),57.209140068662656
+temporal,50,normal,1903,persistence,46.6707493496146
+temporal,50,normal,1903,moving average (10),46.16624679364834
+temporal,50,normal,1903,running mean,70.09148065144993
+temporal,50,normal,1903,LSTM (iid-trained),46.01554475734538
+temporal,50,normal,1903,LSTM (temporal-trained),42.70310718962422
+temporal,50,normal,1903,LSTM (real-trained),58.987867481476854
+temporal,50,normal,1904,persistence,48.512180509434025
+temporal,50,normal,1904,moving average (10),45.009100145641476
+temporal,50,normal,1904,running mean,61.4937508897914
+temporal,50,normal,1904,LSTM (iid-trained),44.840205713885
+temporal,50,normal,1904,LSTM (temporal-trained),42.24138945076109
+temporal,50,normal,1904,LSTM (real-trained),58.599700181048064
+temporal,50,normal,1905,persistence,44.04098959960759
+temporal,50,normal,1905,moving average (10),43.27716401462079
+temporal,50,normal,1905,running mean,60.6334411692211
+temporal,50,normal,1905,LSTM (iid-trained),43.13497417425099
+temporal,50,normal,1905,LSTM (temporal-trained),40.13343663831956
+temporal,50,normal,1905,LSTM (real-trained),56.78900521932124
+temporal,50,critical_health,1901,persistence,43.12355192540654
+temporal,50,critical_health,1901,moving average (10),42.44740260576012
+temporal,50,critical_health,1901,running mean,57.181365922166584
+temporal,50,critical_health,1901,LSTM (iid-trained),42.25514672058916
+temporal,50,critical_health,1901,LSTM (temporal-trained),38.378588682467516
+temporal,50,critical_health,1901,LSTM (real-trained),55.49777675935391
+temporal,50,critical_health,1902,persistence,43.6758303824157
+temporal,50,critical_health,1902,moving average (10),43.58617212042824
+temporal,50,critical_health,1902,running mean,54.7845817159255
+temporal,50,critical_health,1902,LSTM (iid-trained),43.42632356146295
+temporal,50,critical_health,1902,LSTM (temporal-trained),39.73271585869752
+temporal,50,critical_health,1902,LSTM (real-trained),57.20915418277052
+temporal,50,critical_health,1903,persistence,46.67075114337941
+temporal,50,critical_health,1903,moving average (10),46.16621624260334
+temporal,50,critical_health,1903,running mean,70.09140336202674
+temporal,50,critical_health,1903,LSTM (iid-trained),46.01551371192925
+temporal,50,critical_health,1903,LSTM (temporal-trained),42.7030902054762
+temporal,50,critical_health,1903,LSTM (real-trained),58.9878431714169
+temporal,50,critical_health,1904,persistence,48.512180509434025
+temporal,50,critical_health,1904,moving average (10),45.009100145641476
+temporal,50,critical_health,1904,running mean,61.493750889791386
+temporal,50,critical_health,1904,LSTM (iid-trained),44.84020595800822
+temporal,50,critical_health,1904,LSTM (temporal-trained),42.24138962520645
+temporal,50,critical_health,1904,LSTM (real-trained),58.59970034599351
+temporal,50,critical_health,1905,persistence,44.0411215010963
+temporal,50,critical_health,1905,moving average (10),43.27712982673512
+temporal,50,critical_health,1905,running mean,60.63345743603276
+temporal,50,critical_health,1905,LSTM (iid-trained),43.13493774404735
+temporal,50,critical_health,1905,LSTM (temporal-trained),40.133448747526685
+temporal,50,critical_health,1905,LSTM (real-trained),56.78894046221832
+temporal,50,ddos,1901,persistence,50.15843004847418
+temporal,50,ddos,1901,moving average (10),44.25407081635868
+temporal,50,ddos,1901,running mean,58.61446575841413
+temporal,50,ddos,1901,LSTM (iid-trained),44.12403541961784
+temporal,50,ddos,1901,LSTM (temporal-trained),43.15433135464896
+temporal,50,ddos,1901,LSTM (real-trained),58.24290771035927
+temporal,50,ddos,1902,persistence,47.8117007714591
+temporal,50,ddos,1902,moving average (10),46.42941282115897
+temporal,50,ddos,1902,running mean,59.36297017007367
+temporal,50,ddos,1902,LSTM (iid-trained),46.23573220520815
+temporal,50,ddos,1902,LSTM (temporal-trained),42.24603092424907
+temporal,50,ddos,1902,LSTM (real-trained),59.29379689322239
+temporal,50,ddos,1903,persistence,47.128866148179796
+temporal,50,ddos,1903,moving average (10),45.44115228270852
+temporal,50,ddos,1903,running mean,68.45501869467941
+temporal,50,ddos,1903,LSTM (iid-trained),45.26862208975119
+temporal,50,ddos,1903,LSTM (temporal-trained),41.65576729268583
+temporal,50,ddos,1903,LSTM (real-trained),58.1304804477974
+temporal,50,ddos,1904,persistence,49.013327614995205
+temporal,50,ddos,1904,moving average (10),44.51243441839846
+temporal,50,ddos,1904,running mean,56.23692268557573
+temporal,50,ddos,1904,LSTM (iid-trained),44.36823753338254
+temporal,50,ddos,1904,LSTM (temporal-trained),42.860559141904844
+temporal,50,ddos,1904,LSTM (real-trained),57.82569683271053
+temporal,50,ddos,1905,persistence,47.858298841124366
+temporal,50,ddos,1905,moving average (10),45.395095327413884
+temporal,50,ddos,1905,running mean,79.13515263270314
+temporal,50,ddos,1905,LSTM (iid-trained),45.2438356868997
+temporal,50,ddos,1905,LSTM (temporal-trained),42.279840797406635
+temporal,50,ddos,1905,LSTM (real-trained),59.17239641926675
+temporal,100,normal,1901,persistence,31.266563374440302
+temporal,100,normal,1901,moving average (10),32.40049834788587
+temporal,100,normal,1901,running mean,47.96270941058024
+temporal,100,normal,1901,LSTM (iid-trained),32.24533111183026
+temporal,100,normal,1901,LSTM (temporal-trained),27.740060930044784
+temporal,100,normal,1901,LSTM (real-trained),46.871012091613046
+temporal,100,normal,1902,persistence,33.082919046246055
+temporal,100,normal,1902,moving average (10),33.946935443465335
+temporal,100,normal,1902,running mean,43.700493745372206
+temporal,100,normal,1902,LSTM (iid-trained),33.79187498829231
+temporal,100,normal,1902,LSTM (temporal-trained),29.861705321154353
+temporal,100,normal,1902,LSTM (real-trained),47.697923313475535
+temporal,100,normal,1903,persistence,32.37051035986468
+temporal,100,normal,1903,moving average (10),33.734450078729424
+temporal,100,normal,1903,running mean,44.86060604231398
+temporal,100,normal,1903,LSTM (iid-trained),33.5735233464754
+temporal,100,normal,1903,LSTM (temporal-trained),29.309077918169702
+temporal,100,normal,1903,LSTM (real-trained),48.02893512702617
+temporal,100,normal,1904,persistence,32.6457425997808
+temporal,100,normal,1904,moving average (10),32.27875358001934
+temporal,100,normal,1904,running mean,41.0834468083493
+temporal,100,normal,1904,LSTM (iid-trained),32.166782292729366
+temporal,100,normal,1904,LSTM (temporal-trained),29.393580919781463
+temporal,100,normal,1904,LSTM (real-trained),46.85571157479308
+temporal,100,normal,1905,persistence,32.62332927060571
+temporal,100,normal,1905,moving average (10),33.859017108015486
+temporal,100,normal,1905,running mean,42.95060574765085
+temporal,100,normal,1905,LSTM (iid-trained),33.69702641427065
+temporal,100,normal,1905,LSTM (temporal-trained),29.217870368731973
+temporal,100,normal,1905,LSTM (real-trained),47.695017181816524
+temporal,100,critical_health,1901,persistence,31.266580126121994
+temporal,100,critical_health,1901,moving average (10),32.40056433646794
+temporal,100,critical_health,1901,running mean,47.962753799945794
+temporal,100,critical_health,1901,LSTM (iid-trained),32.24539708369666
+temporal,100,critical_health,1901,LSTM (temporal-trained),27.74009069362881
+temporal,100,critical_health,1901,LSTM (real-trained),46.870999425756416
+temporal,100,critical_health,1902,persistence,33.082864607894145
+temporal,100,critical_health,1902,moving average (10),33.94688474874303
+temporal,100,critical_health,1902,running mean,43.700557135227506
+temporal,100,critical_health,1902,LSTM (iid-trained),33.79182824976806
+temporal,100,critical_health,1902,LSTM (temporal-trained),29.86167967560165
+temporal,100,critical_health,1902,LSTM (real-trained),47.697908926922075
+temporal,100,critical_health,1903,persistence,32.37055996502674
+temporal,100,critical_health,1903,moving average (10),33.73449413264858
+temporal,100,critical_health,1903,running mean,44.860655965405094
+temporal,100,critical_health,1903,LSTM (iid-trained),33.57356681194531
+temporal,100,critical_health,1903,LSTM (temporal-trained),29.309118977360082
+temporal,100,critical_health,1903,LSTM (real-trained),48.02896626219696
+temporal,100,critical_health,1904,persistence,32.64564079905893
+temporal,100,critical_health,1904,moving average (10),32.278733403689216
+temporal,100,critical_health,1904,running mean,41.08344557477784
+temporal,100,critical_health,1904,LSTM (iid-trained),32.16676257713023
+temporal,100,critical_health,1904,LSTM (temporal-trained),29.393555476296406
+temporal,100,critical_health,1904,LSTM (real-trained),46.85572557389971
+temporal,100,critical_health,1905,persistence,32.62324966033556
+temporal,100,critical_health,1905,moving average (10),33.858962201440036
+temporal,100,critical_health,1905,running mean,42.9506102171178
+temporal,100,critical_health,1905,LSTM (iid-trained),33.69697113001719
+temporal,100,critical_health,1905,LSTM (temporal-trained),29.21781031324258
+temporal,100,critical_health,1905,LSTM (real-trained),47.69498851156905
+temporal,100,ddos,1901,persistence,31.652991298056538
+temporal,100,ddos,1901,moving average (10),33.03510073001455
+temporal,100,ddos,1901,running mean,43.48034587132069
+temporal,100,ddos,1901,LSTM (iid-trained),32.90346100438069
+temporal,100,ddos,1901,LSTM (temporal-trained),28.965277968119974
+temporal,100,ddos,1901,LSTM (real-trained),47.589550265101224
+temporal,100,ddos,1902,persistence,33.7085506667899
+temporal,100,ddos,1902,moving average (10),33.47221170680334
+temporal,100,ddos,1902,running mean,48.13472567000619
+temporal,100,ddos,1902,LSTM (iid-trained),33.34691452277719
+temporal,100,ddos,1902,LSTM (temporal-trained),29.870756077955946
+temporal,100,ddos,1902,LSTM (real-trained),46.872617774120165
+temporal,100,ddos,1903,persistence,32.18094046573315
+temporal,100,ddos,1903,moving average (10),33.22374200615303
+temporal,100,ddos,1903,running mean,62.57879880136551
+temporal,100,ddos,1903,LSTM (iid-trained),33.08450949118807
+temporal,100,ddos,1903,LSTM (temporal-trained),28.594747194052168
+temporal,100,ddos,1903,LSTM (real-trained),47.614056552146536
+temporal,100,ddos,1904,persistence,32.79036284222534
+temporal,100,ddos,1904,moving average (10),33.34406433650959
+temporal,100,ddos,1904,running mean,53.409552084335076
+temporal,100,ddos,1904,LSTM (iid-trained),33.193766582724834
+temporal,100,ddos,1904,LSTM (temporal-trained),29.193413054256123
+temporal,100,ddos,1904,LSTM (real-trained),47.135317149488266
+temporal,100,ddos,1905,persistence,33.02135356072207
+temporal,100,ddos,1905,moving average (10),34.98046434948323
+temporal,100,ddos,1905,running mean,66.95623334328182
+temporal,100,ddos,1905,LSTM (iid-trained),34.80784651162094
+temporal,100,ddos,1905,LSTM (temporal-trained),30.049072421923746
+temporal,100,ddos,1905,LSTM (real-trained),48.53180106232015
+temporal,200,normal,1901,persistence,22.571943952283537
+temporal,200,normal,1901,moving average (10),27.498375077953096
+temporal,200,normal,1901,running mean,47.53762357243076
+temporal,200,normal,1901,LSTM (iid-trained),27.355894202003267
+temporal,200,normal,1901,LSTM (temporal-trained),21.957313690720436
+temporal,200,normal,1901,LSTM (real-trained),42.162674839183275
+temporal,200,normal,1902,persistence,24.053477634039275
+temporal,200,normal,1902,moving average (10),28.248990467977475
+temporal,200,normal,1902,running mean,52.06572102607293
+temporal,200,normal,1902,LSTM (iid-trained),28.08733958650303
+temporal,200,normal,1902,LSTM (temporal-trained),22.957875868684184
+temporal,200,normal,1902,LSTM (real-trained),43.55470752370568
+temporal,200,normal,1903,persistence,24.594838519669715
+temporal,200,normal,1903,moving average (10),29.436053556728904
+temporal,200,normal,1903,running mean,45.31377298517025
+temporal,200,normal,1903,LSTM (iid-trained),29.276415599159726
+temporal,200,normal,1903,LSTM (temporal-trained),23.651978946470415
+temporal,200,normal,1903,LSTM (real-trained),44.151015907219495
+temporal,200,normal,1904,persistence,24.651200157887864
+temporal,200,normal,1904,moving average (10),29.140963648218403
+temporal,200,normal,1904,running mean,43.897387501669925
+temporal,200,normal,1904,LSTM (iid-trained),28.972536685934507
+temporal,200,normal,1904,LSTM (temporal-trained),23.51458547821564
+temporal,200,normal,1904,LSTM (real-trained),43.38106720459575
+temporal,200,normal,1905,persistence,24.548653091336725
+temporal,200,normal,1905,moving average (10),29.594145534996745
+temporal,200,normal,1905,running mean,43.558880992535634
+temporal,200,normal,1905,LSTM (iid-trained),29.42623852612342
+temporal,200,normal,1905,LSTM (temporal-trained),23.56671185697356
+temporal,200,normal,1905,LSTM (real-trained),44.22655155220701
+temporal,200,critical_health,1901,persistence,22.57187689815234
+temporal,200,critical_health,1901,moving average (10),27.498291693600112
+temporal,200,critical_health,1901,running mean,47.53757696694595
+temporal,200,critical_health,1901,LSTM (iid-trained),27.355811271447955
+temporal,200,critical_health,1901,LSTM (temporal-trained),21.95724362806766
+temporal,200,critical_health,1901,LSTM (real-trained),42.16262196778656
+temporal,200,critical_health,1902,persistence,24.05348412255486
+temporal,200,critical_health,1902,moving average (10),28.24901259914398
+temporal,200,critical_health,1902,running mean,52.0657147688455
+temporal,200,critical_health,1902,LSTM (iid-trained),28.087361082559987
+temporal,200,critical_health,1902,LSTM (temporal-trained),22.957877985231498
+temporal,200,critical_health,1902,LSTM (real-trained),43.55472162781792
+temporal,200,critical_health,1903,persistence,24.59483686381582
+temporal,200,critical_health,1903,moving average (10),29.436066106787806
+temporal,200,critical_health,1903,running mean,45.31375841327005
+temporal,200,critical_health,1903,LSTM (iid-trained),29.27642744074101
+temporal,200,critical_health,1903,LSTM (temporal-trained),23.651981895834805
+temporal,200,critical_health,1903,LSTM (real-trained),44.15101337823832
+temporal,200,critical_health,1904,persistence,24.651192722929398
+temporal,200,critical_health,1904,moving average (10),29.140967036209986
+temporal,200,critical_health,1904,running mean,43.897424113654296
+temporal,200,critical_health,1904,LSTM (iid-trained),28.972539594745562
+temporal,200,critical_health,1904,LSTM (temporal-trained),23.514573093199832
+temporal,200,critical_health,1904,LSTM (real-trained),43.381069342946326
+temporal,200,critical_health,1905,persistence,24.54864622908857
+temporal,200,critical_health,1905,moving average (10),29.594060188370158
+temporal,200,critical_health,1905,running mean,43.558758627486775
+temporal,200,critical_health,1905,LSTM (iid-trained),29.426153964677304
+temporal,200,critical_health,1905,LSTM (temporal-trained),23.5666875634095
+temporal,200,critical_health,1905,LSTM (real-trained),44.226495260095604
+temporal,200,ddos,1901,persistence,23.161741864975852
+temporal,200,ddos,1901,moving average (10),28.141851781275328
+temporal,200,ddos,1901,running mean,38.48455783358258
+temporal,200,ddos,1901,LSTM (iid-trained),27.974726312481568
+temporal,200,ddos,1901,LSTM (temporal-trained),22.384100580280762
+temporal,200,ddos,1901,LSTM (real-trained),43.35643747537403
+temporal,200,ddos,1902,persistence,24.407223548738656
+temporal,200,ddos,1902,moving average (10),31.080022753931768
+temporal,200,ddos,1902,running mean,52.8009074394721
+temporal,200,ddos,1902,LSTM (iid-trained),30.89125488049876
+temporal,200,ddos,1902,LSTM (temporal-trained),24.241688415771197
+temporal,200,ddos,1902,LSTM (real-trained),44.51249454855833
+temporal,200,ddos,1903,persistence,23.836420528677753
+temporal,200,ddos,1903,moving average (10),26.84168290454464
+temporal,200,ddos,1903,running mean,45.56001713043851
+temporal,200,ddos,1903,LSTM (iid-trained),26.693659996366552
+temporal,200,ddos,1903,LSTM (temporal-trained),22.11796184072301
+temporal,200,ddos,1903,LSTM (real-trained),42.59058329920213
+temporal,200,ddos,1904,persistence,24.246389297754284
+temporal,200,ddos,1904,moving average (10),26.451852624608485
+temporal,200,ddos,1904,running mean,39.637787609762654
+temporal,200,ddos,1904,LSTM (iid-trained),26.331406233211872
+temporal,200,ddos,1904,LSTM (temporal-trained),22.679939780713514
+temporal,200,ddos,1904,LSTM (real-trained),41.97406237856768
+temporal,200,ddos,1905,persistence,23.75384189484914
+temporal,200,ddos,1905,moving average (10),27.186127573693142
+temporal,200,ddos,1905,running mean,41.22945157184502
+temporal,200,ddos,1905,LSTM (iid-trained),27.04664569954025
+temporal,200,ddos,1905,LSTM (temporal-trained),22.426052816772188
+temporal,200,ddos,1905,LSTM (real-trained),42.326424730955445
+temporal,400,normal,1901,persistence,18.53319024479675
+temporal,400,normal,1901,moving average (10),26.524574672034078
+temporal,400,normal,1901,running mean,43.22620786365944
+temporal,400,normal,1901,LSTM (iid-trained),26.343910497424893
+temporal,400,normal,1901,LSTM (temporal-trained),19.39138274192916
+temporal,400,normal,1901,LSTM (real-trained),41.19295940573675
+temporal,400,normal,1902,persistence,18.335641774675086
+temporal,400,normal,1902,moving average (10),24.763478759898064
+temporal,400,normal,1902,running mean,38.19568627042671
+temporal,400,normal,1902,LSTM (iid-trained),24.610676701138647
+temporal,400,normal,1902,LSTM (temporal-trained),18.649585594671837
+temporal,400,normal,1902,LSTM (real-trained),39.60591735821176
+temporal,400,normal,1903,persistence,19.688742429420543
+temporal,400,normal,1903,moving average (10),25.28133274764529
+temporal,400,normal,1903,running mean,40.11060498482732
+temporal,400,normal,1903,LSTM (iid-trained),25.12254823629428
+temporal,400,normal,1903,LSTM (temporal-trained),19.320006697582144
+temporal,400,normal,1903,LSTM (real-trained),40.655201180781646
+temporal,400,normal,1904,persistence,19.387227853485374
+temporal,400,normal,1904,moving average (10),22.615676442385933
+temporal,400,normal,1904,running mean,33.464888340657254
+temporal,400,normal,1904,LSTM (iid-trained),22.485919070851875
+temporal,400,normal,1904,LSTM (temporal-trained),18.314115160385487
+temporal,400,normal,1904,LSTM (real-trained),39.11860382911972
+temporal,400,normal,1905,persistence,18.31606906370955
+temporal,400,normal,1905,moving average (10),25.148480552062225
+temporal,400,normal,1905,running mean,37.04864279867016
+temporal,400,normal,1905,LSTM (iid-trained),24.978049935540753
+temporal,400,normal,1905,LSTM (temporal-trained),18.736523442818346
+temporal,400,normal,1905,LSTM (real-trained),40.605995154113025
+temporal,400,critical_health,1901,persistence,18.533178165327108
+temporal,400,critical_health,1901,moving average (10),26.52455507386749
+temporal,400,critical_health,1901,running mean,43.22616608659278
+temporal,400,critical_health,1901,LSTM (iid-trained),26.343890762424643
+temporal,400,critical_health,1901,LSTM (temporal-trained),19.39136244513487
+temporal,400,critical_health,1901,LSTM (real-trained),41.192950695544674
+temporal,400,critical_health,1902,persistence,18.335677491993277
+temporal,400,critical_health,1902,moving average (10),24.76347764539008
+temporal,400,critical_health,1902,running mean,38.19568729479021
+temporal,400,critical_health,1902,LSTM (iid-trained),24.61067616052339
+temporal,400,critical_health,1902,LSTM (temporal-trained),18.649593682556592
+temporal,400,critical_health,1902,LSTM (real-trained),39.60590661708924
+temporal,400,critical_health,1903,persistence,19.6887521746772
+temporal,400,critical_health,1903,moving average (10),25.28136042589095
+temporal,400,critical_health,1903,running mean,40.11063785697594
+temporal,400,critical_health,1903,LSTM (iid-trained),25.122577290405573
+temporal,400,critical_health,1903,LSTM (temporal-trained),19.320024803092693
+temporal,400,critical_health,1903,LSTM (real-trained),40.6552213692898
+temporal,400,critical_health,1904,persistence,19.38724632967796
+temporal,400,critical_health,1904,moving average (10),22.61567337942689
+temporal,400,critical_health,1904,running mean,33.46490696821845
+temporal,400,critical_health,1904,LSTM (iid-trained),22.485916445651142
+temporal,400,critical_health,1904,LSTM (temporal-trained),18.314126561710157
+temporal,400,critical_health,1904,LSTM (real-trained),39.118619536401674
+temporal,400,critical_health,1905,persistence,18.31606746188943
+temporal,400,critical_health,1905,moving average (10),25.148481783279646
+temporal,400,critical_health,1905,running mean,37.04864119761292
+temporal,400,critical_health,1905,LSTM (iid-trained),24.978050941899017
+temporal,400,critical_health,1905,LSTM (temporal-trained),18.736507857416886
+temporal,400,critical_health,1905,LSTM (real-trained),40.60599845905043
+temporal,400,ddos,1901,persistence,18.484177796503822
+temporal,400,ddos,1901,moving average (10),23.428082262708454
+temporal,400,ddos,1901,running mean,34.50621409971443
+temporal,400,ddos,1901,LSTM (iid-trained),23.290856994492675
+temporal,400,ddos,1901,LSTM (temporal-trained),18.159042263991093
+temporal,400,ddos,1901,LSTM (real-trained),39.69603123728208
+temporal,400,ddos,1902,persistence,18.98856637160727
+temporal,400,ddos,1902,moving average (10),24.987154025171055
+temporal,400,ddos,1902,running mean,40.04994027979244
+temporal,400,ddos,1902,LSTM (iid-trained),24.8318749223824
+temporal,400,ddos,1902,LSTM (temporal-trained),19.047282074885256
+temporal,400,ddos,1902,LSTM (real-trained),40.47984519329702
+temporal,400,ddos,1903,persistence,19.517222539977347
+temporal,400,ddos,1903,moving average (10),25.339552659640802
+temporal,400,ddos,1903,running mean,47.53268149329276
+temporal,400,ddos,1903,LSTM (iid-trained),25.17777297397048
+temporal,400,ddos,1903,LSTM (temporal-trained),19.290215037178893
+temporal,400,ddos,1903,LSTM (real-trained),41.06818478198471
+temporal,400,ddos,1904,persistence,19.902058616675678
+temporal,400,ddos,1904,moving average (10),25.8605885264165
+temporal,400,ddos,1904,running mean,44.15404915856942
+temporal,400,ddos,1904,LSTM (iid-trained),25.70194074989873
+temporal,400,ddos,1904,LSTM (temporal-trained),19.809795425480292
+temporal,400,ddos,1904,LSTM (real-trained),41.01764545962621
+temporal,400,ddos,1905,persistence,18.098246208715764
+temporal,400,ddos,1905,moving average (10),26.188943292036893
+temporal,400,ddos,1905,running mean,46.14729452852663
+temporal,400,ddos,1905,LSTM (iid-trained),26.004458870408786
+temporal,400,ddos,1905,LSTM (temporal-trained),19.120008720991272
+temporal,400,ddos,1905,LSTM (real-trained),41.56013432947273
+real,50,normal,1901,persistence,117.49783905399039
+real,50,normal,1901,moving average (10),102.46607133443408
+real,50,normal,1901,running mean,72.5656246010716
+real,50,normal,1901,LSTM (iid-trained),102.11505609597246
+real,50,normal,1901,LSTM (temporal-trained),105.19481229411751
+real,50,normal,1901,LSTM (real-trained),124.62204885979882
+real,50,normal,1902,persistence,194.46562115646591
+real,50,normal,1902,moving average (10),172.72381079223044
+real,50,normal,1902,running mean,141.8888570942711
+real,50,normal,1902,LSTM (iid-trained),171.9590124856357
+real,50,normal,1902,LSTM (temporal-trained),184.78662877497345
+real,50,normal,1902,LSTM (real-trained),210.32810579644385
+real,50,normal,1903,persistence,103.35103595046937
+real,50,normal,1903,moving average (10),91.04596408760224
+real,50,normal,1903,running mean,94.9520606960924
+real,50,normal,1903,LSTM (iid-trained),90.85018331535952
+real,50,normal,1903,LSTM (temporal-trained),94.18206171959137
+real,50,normal,1903,LSTM (real-trained),118.16717063684084
+real,50,normal,1904,persistence,124.93118311836018
+real,50,normal,1904,moving average (10),124.46750625306169
+real,50,normal,1904,running mean,88.80331797292573
+real,50,normal,1904,LSTM (iid-trained),124.01438583899579
+real,50,normal,1904,LSTM (temporal-trained),126.85988424079152
+real,50,normal,1904,LSTM (real-trained),140.9988180807352
+real,50,normal,1905,persistence,915.3373035177349
+real,50,normal,1905,moving average (10),854.9718907965232
+real,50,normal,1905,running mean,946.9105793930106
+real,50,normal,1905,LSTM (iid-trained),841.8904933460309
+real,50,normal,1905,LSTM (temporal-trained),881.0483530380945
+real,50,normal,1905,LSTM (real-trained),429.2086463852031
+real,50,critical_health,1901,persistence,117.49783905399039
+real,50,critical_health,1901,moving average (10),102.46607133443408
+real,50,critical_health,1901,running mean,72.5656246010716
+real,50,critical_health,1901,LSTM (iid-trained),102.11505616018697
+real,50,critical_health,1901,LSTM (temporal-trained),105.1948111498729
+real,50,critical_health,1901,LSTM (real-trained),124.62204795364914
+real,50,critical_health,1902,persistence,194.46562115646591
+real,50,critical_health,1902,moving average (10),172.72381079223047
+real,50,critical_health,1902,running mean,141.88885709427112
+real,50,critical_health,1902,LSTM (iid-trained),171.95901513208045
+real,50,critical_health,1902,LSTM (temporal-trained),184.78663518923898
+real,50,critical_health,1902,LSTM (real-trained),210.32810295868137
+real,50,critical_health,1903,persistence,103.35103595046935
+real,50,critical_health,1903,moving average (10),91.04596408760221
+real,50,critical_health,1903,running mean,94.95206069609242
+real,50,critical_health,1903,LSTM (iid-trained),90.85018763977398
+real,50,critical_health,1903,LSTM (temporal-trained),94.18206077859419
+real,50,critical_health,1903,LSTM (real-trained),118.1671669803083
+real,50,critical_health,1904,persistence,124.93118311836015
+real,50,critical_health,1904,moving average (10),124.46750625306171
+real,50,critical_health,1904,running mean,88.80331797292573
+real,50,critical_health,1904,LSTM (iid-trained),124.01438541286834
+real,50,critical_health,1904,LSTM (temporal-trained),126.85988753667688
+real,50,critical_health,1904,LSTM (real-trained),140.9988175409052
+real,50,critical_health,1905,persistence,915.3373035177349
+real,50,critical_health,1905,moving average (10),854.9718907965232
+real,50,critical_health,1905,running mean,946.9105793930105
+real,50,critical_health,1905,LSTM (iid-trained),841.8905310883575
+real,50,critical_health,1905,LSTM (temporal-trained),881.0483270209328
+real,50,critical_health,1905,LSTM (real-trained),429.20863338039766
+real,50,ddos,1901,persistence,135.98145419384633
+real,50,ddos,1901,moving average (10),138.0186721065729
+real,50,ddos,1901,running mean,101.31055992531309
+real,50,ddos,1901,LSTM (iid-trained),137.83438932030427
+real,50,ddos,1901,LSTM (temporal-trained),135.0447018104378
+real,50,ddos,1901,LSTM (real-trained),161.40837998538302
+real,50,ddos,1902,persistence,259.7718052794436
+real,50,ddos,1902,moving average (10),200.94053969027757
+real,50,ddos,1902,running mean,164.760144832716
+real,50,ddos,1902,LSTM (iid-trained),199.36394925432467
+real,50,ddos,1902,LSTM (temporal-trained),210.74805670581438
+real,50,ddos,1902,LSTM (real-trained),249.24218598537325
+real,50,ddos,1903,persistence,115.48527586799572
+real,50,ddos,1903,moving average (10),95.88203285818744
+real,50,ddos,1903,running mean,117.66230453970515
+real,50,ddos,1903,LSTM (iid-trained),95.39989544464096
+real,50,ddos,1903,LSTM (temporal-trained),100.61714727947093
+real,50,ddos,1903,LSTM (real-trained),125.2223954915481
+real,50,ddos,1904,persistence,188.75059608744186
+real,50,ddos,1904,moving average (10),164.28467585834767
+real,50,ddos,1904,running mean,124.26713218485861
+real,50,ddos,1904,LSTM (iid-trained),163.37380211676842
+real,50,ddos,1904,LSTM (temporal-trained),172.12912788413945
+real,50,ddos,1904,LSTM (real-trained),206.63330786288915
+real,50,ddos,1905,persistence,886.1856250118166
+real,50,ddos,1905,moving average (10),704.1494399583643
+real,50,ddos,1905,running mean,819.7893570040291
+real,50,ddos,1905,LSTM (iid-trained),691.6897273870828
+real,50,ddos,1905,LSTM (temporal-trained),768.3493302543657
+real,50,ddos,1905,LSTM (real-trained),411.1793068621343
+real,100,normal,1901,persistence,108.08221791027289
+real,100,normal,1901,moving average (10),91.71299248955985
+real,100,normal,1901,running mean,73.4485897983395
+real,100,normal,1901,LSTM (iid-trained),91.74524600410345
+real,100,normal,1901,LSTM (temporal-trained),96.40842900391154
+real,100,normal,1901,LSTM (real-trained),121.3488393530585
+real,100,normal,1902,persistence,175.6062230485078
+real,100,normal,1902,moving average (10),148.16755436508367
+real,100,normal,1902,running mean,132.1812101927203
+real,100,normal,1902,LSTM (iid-trained),147.32723509932305
+real,100,normal,1902,LSTM (temporal-trained),151.0044501505027
+real,100,normal,1902,LSTM (real-trained),158.63779678209258
+real,100,normal,1903,persistence,84.99765441220039
+real,100,normal,1903,moving average (10),80.7178744320784
+real,100,normal,1903,running mean,89.49438676450725
+real,100,normal,1903,LSTM (iid-trained),80.66506461762629
+real,100,normal,1903,LSTM (temporal-trained),81.50474739296027
+real,100,normal,1903,LSTM (real-trained),107.00068695066669
+real,100,normal,1904,persistence,144.697844842399
+real,100,normal,1904,moving average (10),123.93191092353469
+real,100,normal,1904,running mean,92.62378056937875
+real,100,normal,1904,LSTM (iid-trained),123.51994963392592
+real,100,normal,1904,LSTM (temporal-trained),127.16608490408848
+real,100,normal,1904,LSTM (real-trained),153.07506793505783
+real,100,normal,1905,persistence,840.0206450880896
+real,100,normal,1905,moving average (10),770.8242918695141
+real,100,normal,1905,running mean,769.3573740747104
+real,100,normal,1905,LSTM (iid-trained),761.2257834181532
+real,100,normal,1905,LSTM (temporal-trained),825.2986838608781
+real,100,normal,1905,LSTM (real-trained),498.731969998381
+real,100,critical_health,1901,persistence,108.08221791027289
+real,100,critical_health,1901,moving average (10),91.71299248955984
+real,100,critical_health,1901,running mean,73.4485897983395
+real,100,critical_health,1901,LSTM (iid-trained),91.74524333009073
+real,100,critical_health,1901,LSTM (temporal-trained),96.4084270525623
+real,100,critical_health,1901,LSTM (real-trained),121.34884298388975
+real,100,critical_health,1902,persistence,175.6062230485078
+real,100,critical_health,1902,moving average (10),148.1673233956462
+real,100,critical_health,1902,running mean,132.18064853090746
+real,100,critical_health,1902,LSTM (iid-trained),147.32699861185296
+real,100,critical_health,1902,LSTM (temporal-trained),151.00438392122152
+real,100,critical_health,1902,LSTM (real-trained),158.63749205162452
+real,100,critical_health,1903,persistence,84.99765441220039
+real,100,critical_health,1903,moving average (10),80.7178744320784
+real,100,critical_health,1903,running mean,89.49438676450725
+real,100,critical_health,1903,LSTM (iid-trained),80.66506572394168
+real,100,critical_health,1903,LSTM (temporal-trained),81.50474769344983
+real,100,critical_health,1903,LSTM (real-trained),107.00069008884027
+real,100,critical_health,1904,persistence,144.697844842399
+real,100,critical_health,1904,moving average (10),123.93191092353469
+real,100,critical_health,1904,running mean,92.62378056937875
+real,100,critical_health,1904,LSTM (iid-trained),123.51994530732924
+real,100,critical_health,1904,LSTM (temporal-trained),127.1660817695464
+real,100,critical_health,1904,LSTM (real-trained),153.07506048271756
+real,100,critical_health,1905,persistence,840.0206450880896
+real,100,critical_health,1905,moving average (10),770.8239367031632
+real,100,critical_health,1905,running mean,769.3557883565464
+real,100,critical_health,1905,LSTM (iid-trained),761.225424172169
+real,100,critical_health,1905,LSTM (temporal-trained),825.2985040200388
+real,100,critical_health,1905,LSTM (real-trained),498.73198038756857
+real,100,ddos,1901,persistence,124.35904787864303
+real,100,ddos,1901,moving average (10),101.73768522491986
+real,100,ddos,1901,running mean,76.99104700804101
+real,100,ddos,1901,LSTM (iid-trained),101.38529313426426
+real,100,ddos,1901,LSTM (temporal-trained),106.16700346941887
+real,100,ddos,1901,LSTM (real-trained),126.89078304522484
+real,100,ddos,1902,persistence,172.7303093496641
+real,100,ddos,1902,moving average (10),151.61360249885985
+real,100,ddos,1902,running mean,142.6423478564095
+real,100,ddos,1902,LSTM (iid-trained),150.81623808166134
+real,100,ddos,1902,LSTM (temporal-trained),150.2206712417749
+real,100,ddos,1902,LSTM (real-trained),172.27773099739238
+real,100,ddos,1903,persistence,80.83801968074094
+real,100,ddos,1903,moving average (10),76.602523766769
+real,100,ddos,1903,running mean,81.72063429539193
+real,100,ddos,1903,LSTM (iid-trained),76.30871445267495
+real,100,ddos,1903,LSTM (temporal-trained),73.33100599581101
+real,100,ddos,1903,LSTM (real-trained),100.68160970595936
+real,100,ddos,1904,persistence,141.7316271918587
+real,100,ddos,1904,moving average (10),133.047916570388
+real,100,ddos,1904,running mean,104.70514951371325
+real,100,ddos,1904,LSTM (iid-trained),132.60909520918315
+real,100,ddos,1904,LSTM (temporal-trained),134.6255607995935
+real,100,ddos,1904,LSTM (real-trained),159.82721005405998
+real,100,ddos,1905,persistence,946.6277747106659
+real,100,ddos,1905,moving average (10),808.8606229818934
+real,100,ddos,1905,running mean,805.2828136426405
+real,100,ddos,1905,LSTM (iid-trained),796.2262831731573
+real,100,ddos,1905,LSTM (temporal-trained),860.4283768593682
+real,100,ddos,1905,LSTM (real-trained),478.7101045275152
+real,200,normal,1901,persistence,126.61437693092262
+real,200,normal,1901,moving average (10),111.20132259819924
+real,200,normal,1901,running mean,85.31616860088278
+real,200,normal,1901,LSTM (iid-trained),111.04224008713919
+real,200,normal,1901,LSTM (temporal-trained),116.73525955767762
+real,200,normal,1901,LSTM (real-trained),132.5153775084456
+real,200,normal,1902,persistence,179.00097691176163
+real,200,normal,1902,moving average (10),142.43322613761535
+real,200,normal,1902,running mean,126.98252449764973
+real,200,normal,1902,LSTM (iid-trained),141.8306182818902
+real,200,normal,1902,LSTM (temporal-trained),148.634280299925
+real,200,normal,1902,LSTM (real-trained),169.1397635298268
+real,200,normal,1903,persistence,82.34000110184486
+real,200,normal,1903,moving average (10),76.03258360338414
+real,200,normal,1903,running mean,84.59223676531492
+real,200,normal,1903,LSTM (iid-trained),75.71340608962748
+real,200,normal,1903,LSTM (temporal-trained),72.97367211060617
+real,200,normal,1903,LSTM (real-trained),103.8063111323575
+real,200,normal,1904,persistence,157.67466727007206
+real,200,normal,1904,moving average (10),141.5006417112594
+real,200,normal,1904,running mean,106.61244681178361
+real,200,normal,1904,LSTM (iid-trained),141.18070401346554
+real,200,normal,1904,LSTM (temporal-trained),147.85588469060417
+real,200,normal,1904,LSTM (real-trained),176.6328295845722
+real,200,normal,1905,persistence,1012.9548969714108
+real,200,normal,1905,moving average (10),786.0641595339573
+real,200,normal,1905,running mean,753.4276448053238
+real,200,normal,1905,LSTM (iid-trained),774.0530883115002
+real,200,normal,1905,LSTM (temporal-trained),885.004021981701
+real,200,normal,1905,LSTM (real-trained),449.3854930045457
+real,200,critical_health,1901,persistence,126.61437693092262
+real,200,critical_health,1901,moving average (10),111.2013225981992
+real,200,critical_health,1901,running mean,85.31616860088278
+real,200,critical_health,1901,LSTM (iid-trained),111.0422395475476
+real,200,critical_health,1901,LSTM (temporal-trained),116.7352555568693
+real,200,critical_health,1901,LSTM (real-trained),132.5153809086452
+real,200,critical_health,1902,persistence,179.00097691176163
+real,200,critical_health,1902,moving average (10),142.43322613761535
+real,200,critical_health,1902,running mean,126.98252449764978
+real,200,critical_health,1902,LSTM (iid-trained),141.83061520818728
+real,200,critical_health,1902,LSTM (temporal-trained),148.63427946237996
+real,200,critical_health,1902,LSTM (real-trained),169.13976173923504
+real,200,critical_health,1903,persistence,82.33995264892886
+real,200,critical_health,1903,moving average (10),76.0325529110149
+real,200,critical_health,1903,running mean,84.59218812987774
+real,200,critical_health,1903,LSTM (iid-trained),75.71337887602006
+real,200,critical_health,1903,LSTM (temporal-trained),72.9736367494948
+real,200,critical_health,1903,LSTM (real-trained),103.80627168291858
+real,200,critical_health,1904,persistence,157.67466727007206
+real,200,critical_health,1904,moving average (10),141.50054287343778
+real,200,critical_health,1904,running mean,106.61228066735498
+real,200,critical_health,1904,LSTM (iid-trained),141.18060824830363
+real,200,critical_health,1904,LSTM (temporal-trained),147.85582203081938
+real,200,critical_health,1904,LSTM (real-trained),176.63291908946044
+real,200,critical_health,1905,persistence,949.3043702218099
+real,200,critical_health,1905,moving average (10),735.5496914254829
+real,200,critical_health,1905,running mean,713.1259819085817
+real,200,critical_health,1905,LSTM (iid-trained),724.9171241595589
+real,200,critical_health,1905,LSTM (temporal-trained),831.0489532749998
+real,200,critical_health,1905,LSTM (real-trained),436.69356130246007
+real,200,ddos,1901,persistence,114.78768522858375
+real,200,ddos,1901,moving average (10),98.40684896406219
+real,200,ddos,1901,running mean,75.30131562431991
+real,200,ddos,1901,LSTM (iid-trained),98.38593811287014
+real,200,ddos,1901,LSTM (temporal-trained),104.5720582366664
+real,200,ddos,1901,LSTM (real-trained),124.46778039944122
+real,200,ddos,1902,persistence,168.8062461643941
+real,200,ddos,1902,moving average (10),122.19506211971631
+real,200,ddos,1902,running mean,109.03067735620911
+real,200,ddos,1902,LSTM (iid-trained),121.84609923473192
+real,200,ddos,1902,LSTM (temporal-trained),134.92764521853468
+real,200,ddos,1902,LSTM (real-trained),148.22705259461068
+real,200,ddos,1903,persistence,77.98225954676796
+real,200,ddos,1903,moving average (10),75.92472462133316
+real,200,ddos,1903,running mean,93.80815736751373
+real,200,ddos,1903,LSTM (iid-trained),75.71542526466573
+real,200,ddos,1903,LSTM (temporal-trained),72.81497578456468
+real,200,ddos,1903,LSTM (real-trained),95.76973871756068
+real,200,ddos,1904,persistence,136.1580281120727
+real,200,ddos,1904,moving average (10),121.66668879797002
+real,200,ddos,1904,running mean,94.06211855213938
+real,200,ddos,1904,LSTM (iid-trained),121.37054833258418
+real,200,ddos,1904,LSTM (temporal-trained),124.92758631685359
+real,200,ddos,1904,LSTM (real-trained),166.18649784084056
+real,200,ddos,1905,persistence,629.1762075078931
+real,200,ddos,1905,moving average (10),498.42256948605564
+real,200,ddos,1905,running mean,526.9839415278219
+real,200,ddos,1905,LSTM (iid-trained),492.32918383037605
+real,200,ddos,1905,LSTM (temporal-trained),569.0445955997378
+real,200,ddos,1905,LSTM (real-trained),343.79599699807403
+real,400,normal,1901,persistence,116.85631551104684
+real,400,normal,1901,moving average (10),93.80924292079689
+real,400,normal,1901,running mean,74.43205498055714
+real,400,normal,1901,LSTM (iid-trained),93.84482213314642
+real,400,normal,1901,LSTM (temporal-trained),102.7363290750903
+real,400,normal,1901,LSTM (real-trained),115.35484644970428
+real,400,normal,1902,persistence,189.6409461345639
+real,400,normal,1902,moving average (10),141.61710976687456
+real,400,normal,1902,running mean,128.38879233948285
+real,400,normal,1902,LSTM (iid-trained),141.03542406329962
+real,400,normal,1902,LSTM (temporal-trained),152.88714657981947
+real,400,normal,1902,LSTM (real-trained),160.56381710056098
+real,400,normal,1903,persistence,76.4531036055022
+real,400,normal,1903,moving average (10),74.08690070864098
+real,400,normal,1903,running mean,83.54039506136324
+real,400,normal,1903,LSTM (iid-trained),73.75277299922854
+real,400,normal,1903,LSTM (temporal-trained),70.56659487954461
+real,400,normal,1903,LSTM (real-trained),97.31690330187344
+real,400,normal,1904,persistence,124.35393353294475
+real,400,normal,1904,moving average (10),122.65844766859475
+real,400,normal,1904,running mean,94.66991547313815
+real,400,normal,1904,LSTM (iid-trained),122.18087268600597
+real,400,normal,1904,LSTM (temporal-trained),119.72406366445836
+real,400,normal,1904,LSTM (real-trained),153.43855169677502
+real,400,normal,1905,persistence,661.9358924850512
+real,400,normal,1905,moving average (10),534.2156272111164
+real,400,normal,1905,running mean,563.4693611870391
+real,400,normal,1905,LSTM (iid-trained),527.1696409518245
+real,400,normal,1905,LSTM (temporal-trained),597.8105552776512
+real,400,normal,1905,LSTM (real-trained),357.48333070222884
+real,400,critical_health,1901,persistence,116.85631551104684
+real,400,critical_health,1901,moving average (10),93.8092330004622
+real,400,critical_health,1901,running mean,74.43202070489107
+real,400,critical_health,1901,LSTM (iid-trained),93.84481011745703
+real,400,critical_health,1901,LSTM (temporal-trained),102.73632996005514
+real,400,critical_health,1901,LSTM (real-trained),115.35399356731932
+real,400,critical_health,1902,persistence,187.96181212238633
+real,400,critical_health,1902,moving average (10),140.3826356624553
+real,400,critical_health,1902,running mean,128.29331031227915
+real,400,critical_health,1902,LSTM (iid-trained),139.75583688319736
+real,400,critical_health,1902,LSTM (temporal-trained),150.17042463775718
+real,400,critical_health,1902,LSTM (real-trained),159.15235401180402
+real,400,critical_health,1903,persistence,76.45075522886104
+real,400,critical_health,1903,moving average (10),74.08376702265535
+real,400,critical_health,1903,running mean,83.53606909646346
+real,400,critical_health,1903,LSTM (iid-trained),73.74965161518925
+real,400,critical_health,1903,LSTM (temporal-trained),70.56384085700819
+real,400,critical_health,1903,LSTM (real-trained),97.31261227972008
+real,400,critical_health,1904,persistence,124.35393353294477
+real,400,critical_health,1904,moving average (10),122.65844766859475
+real,400,critical_health,1904,running mean,94.66991547313815
+real,400,critical_health,1904,LSTM (iid-trained),122.18087739529919
+real,400,critical_health,1904,LSTM (temporal-trained),119.72406768543513
+real,400,critical_health,1904,LSTM (real-trained),153.4385639907052
+real,400,critical_health,1905,persistence,506.1384570019758
+real,400,critical_health,1905,moving average (10),401.58115903896856
+real,400,critical_health,1905,running mean,417.1507069594335
+real,400,critical_health,1905,LSTM (iid-trained),397.455271027387
+real,400,critical_health,1905,LSTM (temporal-trained),461.0201340124152
+real,400,critical_health,1905,LSTM (real-trained),317.15348511918114
+real,400,ddos,1901,persistence,126.49978153982391
+real,400,ddos,1901,moving average (10),100.33188399514752
+real,400,ddos,1901,running mean,81.31334248269006
+real,400,ddos,1901,LSTM (iid-trained),100.218027322759
+real,400,ddos,1901,LSTM (temporal-trained),107.22083857982332
+real,400,ddos,1901,LSTM (real-trained),105.94612774759452
+real,400,ddos,1902,persistence,151.38596909796541
+real,400,ddos,1902,moving average (10),129.67483029689723
+real,400,ddos,1902,running mean,122.41480040812063
+real,400,ddos,1902,LSTM (iid-trained),128.91776289255722
+real,400,ddos,1902,LSTM (temporal-trained),127.52467825070394
+real,400,ddos,1902,LSTM (real-trained),150.73263697695498
+real,400,ddos,1903,persistence,77.77958459662901
+real,400,ddos,1903,moving average (10),77.01311843143694
+real,400,ddos,1903,running mean,88.58725433604741
+real,400,ddos,1903,LSTM (iid-trained),76.68339564672324
+real,400,ddos,1903,LSTM (temporal-trained),70.47113373873876
+real,400,ddos,1903,LSTM (real-trained),99.73893806848595
+real,400,ddos,1904,persistence,124.59413449800722
+real,400,ddos,1904,moving average (10),132.6218327984817
+real,400,ddos,1904,running mean,103.88312196915382
+real,400,ddos,1904,LSTM (iid-trained),132.16661960899688
+real,400,ddos,1904,LSTM (temporal-trained),123.99711338328494
+real,400,ddos,1904,LSTM (real-trained),158.8945464578337
+real,400,ddos,1905,persistence,360.19983975166724
+real,400,ddos,1905,moving average (10),286.01351153203046
+real,400,ddos,1905,running mean,307.8263331805096
+real,400,ddos,1905,LSTM (iid-trained),283.6145311989897
+real,400,ddos,1905,LSTM (temporal-trained),326.65033286978155
+real,400,ddos,1905,LSTM (real-trained),244.35554056573488

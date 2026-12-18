@@ -1,0 +1,5 @@
+agent,loads,n,exact_match,within_one_node,mean_normalised_regret
+PPO aware (S4),uniform loads 1-130 % of fleet capacity,5000,0.7078,0.7806,0.22041230918351612
+PPO aware (S4),held-out admitted loads (simulator),3000,0.979,1.0,0.000623034934682728
+PPO blind (S4b),uniform loads 1-130 % of fleet capacity,5000,0.7218,0.7806,0.22114824216914514
+PPO blind (S4b),held-out admitted loads (simulator),3000,0.982,1.0,0.000524425397323389

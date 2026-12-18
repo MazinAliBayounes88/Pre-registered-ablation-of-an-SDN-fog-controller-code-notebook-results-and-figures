@@ -1,0 +1,7 @@
+,mape,mape,rmse,rmse
+,mean,median,mean,median
+forecaster,,,,
+LSTM,237.379,165.69,1.082,0.855
+moving average (10),203.227,132.977,1.059,0.824
+persistence,215.908,167.287,1.438,1.131
+running mean,248.636,128.643,1.091,0.843

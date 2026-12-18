@@ -1,0 +1,4 @@
+traffic,LSTM (iid-trained),LSTM (real-trained),LSTM (temporal-trained),moving average (10),persistence,running mean
+iid,20.46,39.32,22.07,20.46,27.08,19.69
+real,224.51,195.52,240.95,226.71,264.54,219.38
+temporal,32.67,47.25,28.09,32.83,30.42,48.75

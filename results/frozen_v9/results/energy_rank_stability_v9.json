@@ -1,0 +1,40 @@
+{
+ "rank_pivot": {
+  "BASELINE": {
+   "system1_round_robin": 5.0,
+   "system2_ml_only_xgboost": 3.0,
+   "system3_rl_only_ppo": 4.0,
+   "system4_xgboost_ppo": 2.0,
+   "system5_lstm_xgboost_ppo": 1.0
+  },
+  "HIGH": {
+   "system1_round_robin": 5.0,
+   "system2_ml_only_xgboost": 3.0,
+   "system3_rl_only_ppo": 4.0,
+   "system4_xgboost_ppo": 2.0,
+   "system5_lstm_xgboost_ppo": 1.0
+  },
+  "LOW": {
+   "system1_round_robin": 5.0,
+   "system2_ml_only_xgboost": 3.0,
+   "system3_rl_only_ppo": 4.0,
+   "system4_xgboost_ppo": 2.0,
+   "system5_lstm_xgboost_ppo": 1.0
+  }
+ },
+ "spearman_correlations": {
+  "LOW_vs_BASELINE": {
+   "spearman_rho": 0.9999999999999999,
+   "p_value": 1.4042654220543672e-24
+  },
+  "LOW_vs_HIGH": {
+   "spearman_rho": 0.9999999999999999,
+   "p_value": 1.4042654220543672e-24
+  },
+  "BASELINE_vs_HIGH": {
+   "spearman_rho": 0.9999999999999999,
+   "p_value": 1.4042654220543672e-24
+  }
+ },
+ "ranking_fully_stable": true
+}

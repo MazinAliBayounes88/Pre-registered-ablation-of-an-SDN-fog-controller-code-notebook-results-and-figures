@@ -1,0 +1,14 @@
+# Versions below are the ones the notebook printed in Colab (cell 4, "Library versions"), Python 3.13 per the Colab traceback paths.
+# They are what the shipped results were produced with. Packages without a version were not recorded in the notebook output.
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+xgboost==3.4.1
+tensorflow==2.21.0          # LSTM forecaster; preinstalled in Colab
+stable-baselines3==2.9.2    # PPO
+gymnasium==1.4.0
+matplotlib
+scikit-learn
+datasets                    # Hugging Face copy of the TrafficLabelling files (notebook cells 84-87)
+kagglehub                   # Kaggle mirror of MachineLearningCSV (notebook cell 12)
+requests

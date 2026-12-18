@@ -1,0 +1,10 @@
+hypothesis,rule,observed,verdict
+H1 selective mitigation,flow benign-block <= 0.5 x uniform-70 % in all 4 DDoS cells (Holm p<0.05),"4/4 DDoS cells; flow-level blocks MORE benign than uniform in 2/8 normal+critical cells (reported, no rule)",SUPPORTED
+H2 security-aware PPO,aware better in >=3/4 DDoS cells (Holm p<0.05) and not significantly worse in the 8 other cells,better in 1/4 DDoS cells; significantly worse in 2/8 other cells,NOT SUPPORTED
+H3 predictive (control_lag=1) [synthetic AR traffic; v8's test],S5 better than S7 and than S4 in >=9/12 cells (Holm p<0.05) AND LSTM MAPE < moving-average MAPE,S5<S7 in 2/12; S5<S4 in 4/12; MAPE LSTM 28.30% vs MA 32.97% (paired p=9.02e-186),NOT SUPPORTED -> remove 'Predictive' from the title
+H4 PPO vs closed form,"median EDP ratio S4/S6 with 95 % CI inside [0.98, 1.02]","median 1.000 CI [1.000, 1.000]",SUPPORTED (PPO matches the closed form)
+H5 energy per delivered benign packet,"reported, no sign assumed",mean change S4 vs S1 = -34.1 % (range -68.6 .. 0.0),REPORTED
+H3 predictive (control_lag=0) [comparator: expected NOT to help],S5 better than S7 and than S4 in >=9/12 cells (Holm p<0.05) AND LSTM MAPE < moving-average MAPE,S5<S7 in 1/12; S5<S4 in 0/12; MAPE LSTM 28.30% vs MA 32.97% (paired p=9.02e-186),NOT SUPPORTED -> remove 'Predictive' from the title
+"H3b predictive on REAL traffic (control_lag=1, windows as units)",S5 better than S7 and than S4 in >=9/12 cells (Holm p_t<0.05) AND H6 supported AND >=12 test windows,S5<S7 in 0/12; S5<S4 in 3/12 (Holm t); report-only Holm-Wilcoxon: 0/12 and 3/12; windows W=16; in-run MAPE LSTM 224.06% vs MA 213.43%,NOT SUPPORTED (H6 not supported)
+H6 forecast on held-out real days,"LSTM MAPE < MA(10) MAPE: median paired diff < 0, Wilcoxon p < 0.05, >= 5 windows",16 windows; median MAPE LSTM 165.69% vs MA(10) 132.98% vs persistence 167.29%; median paired diff 29.087; Wilcoxon p=3.05e-05,NOT SUPPORTED
+TITLE RULE ('Predictive'),keep 'Predictive' only if H3b AND H6 are supported,H3b: NOT SUPPORTED (H6 not supported) | H6: NOT SUPPORTED,REMOVE 'Predictive' from the title

@@ -1,0 +1,4 @@
+TrafficLabelling table written from a Hugging Face parquet copy (not the official zip).
+Hugging Face dataset bvsam/cic-ids-2017, config traffic_labels, split train.
+Timestamp: 24-hour, UTC as stored in that copy; per-day files named like the official ones.
+rows per day: {'Monday': 529918, 'Tuesday': 445909, 'Wednesday': 692703, 'Thursday': 458968, 'Friday': 703245}; rows outside 2017-07-03..07 dropped: 288602

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+*.log
+# datasets, trained weights and secrets must never be committed
+data/
+datasets/
+*.pt
+*.pkl
+*.zip
+kaggle.json
+.env
+# scratch written by the checks
+results/_recalc/

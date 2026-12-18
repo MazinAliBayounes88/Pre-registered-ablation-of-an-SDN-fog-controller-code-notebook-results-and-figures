@@ -1,0 +1,84 @@
+{
+  "bin_s": 60,
+  "n_real": 60,
+  "native_resolution_s": 60,
+  "winsor_q": 0.99,
+  "winsor_clip_pps": 7892.7003333333405,
+  "min_mult": 0.05,
+  "train_days": [
+    "Monday",
+    "Tuesday",
+    "Wednesday"
+  ],
+  "test_days": [
+    "Thursday",
+    "Friday"
+  ],
+  "bins_per_day": {
+    "Monday": 487,
+    "Tuesday": 488,
+    "Wednesday": 509,
+    "Thursday": 486,
+    "Friday": 484
+  },
+  "files": {
+    "Monday": [
+      {
+        "file": "Monday-WorkingHours.pcap_ISCX.csv",
+        "format": "%m/%d/%Y %H:%M:%S",
+        "pm_fix_applied": false,
+        "native_resolution_s": 1,
+        "hour_min": 11,
+        "hour_max": 20,
+        "n_benign_flows": 529918
+      }
+    ],
+    "Tuesday": [
+      {
+        "file": "Tuesday-WorkingHours.pcap_ISCX.csv",
+        "format": "%m/%d/%Y %H:%M:%S",
+        "pm_fix_applied": false,
+        "native_resolution_s": 60,
+        "hour_min": 11,
+        "hour_max": 20,
+        "n_benign_flows": 432074
+      }
+    ],
+    "Wednesday": [
+      {
+        "file": "Wednesday-workingHours.pcap_ISCX.csv",
+        "format": "%m/%d/%Y %H:%M:%S",
+        "pm_fix_applied": false,
+        "native_resolution_s": 60,
+        "hour_min": 11,
+        "hour_max": 20,
+        "n_benign_flows": 440031
+      }
+    ],
+    "Thursday": [
+      {
+        "file": "Thursday-WorkingHours.pcap_ISCX.csv",
+        "format": "%m/%d/%Y %H:%M:%S",
+        "pm_fix_applied": false,
+        "native_resolution_s": 60,
+        "hour_min": 11,
+        "hour_max": 20,
+        "n_benign_flows": 456752
+      }
+    ],
+    "Friday": [
+      {
+        "file": "Friday-WorkingHours.pcap_ISCX.csv",
+        "format": "%m/%d/%Y %H:%M:%S",
+        "pm_fix_applied": false,
+        "native_resolution_s": 60,
+        "hour_min": 11,
+        "hour_max": 20,
+        "n_benign_flows": 414322
+      }
+    ]
+  },
+  "attribution_note": "packets of a flow are attributed to the bin of the flow START time (Timestamp = flow start)",
+  "n_train_windows": 24,
+  "n_test_windows": 16
+}

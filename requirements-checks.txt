@@ -1,0 +1,4 @@
+# Only what is needed to run `make test` / `make reanalyze` (no TensorFlow, no PPO, no ns-3).
+numpy
+pandas
+scipy

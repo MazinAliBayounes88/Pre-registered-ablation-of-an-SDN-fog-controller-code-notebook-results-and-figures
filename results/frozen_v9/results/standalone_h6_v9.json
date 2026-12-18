@@ -1,0 +1,10 @@
+{
+ "n_windows": 16,
+ "median_mape_lstm": 165.6901867812917,
+ "median_mape_ma10": 132.97683253145212,
+ "median_mape_persistence": 167.28703593888696,
+ "median_paired_diff_lstm_minus_ma": 29.087030931222557,
+ "p_wilcoxon": 3.0517578125e-05,
+ "p_ttest": 6.470623726839663e-05,
+ "verdict": "NOT SUPPORTED"
+}

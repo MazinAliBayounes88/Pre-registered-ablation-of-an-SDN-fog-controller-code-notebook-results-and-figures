@@ -1,0 +1,16 @@
+config,system,mean_energy_joules,rank
+LOW,system1_round_robin,24902.402969941257,5.0
+LOW,system2_ml_only_xgboost,21767.62277365894,3.0
+LOW,system3_rl_only_ppo,23766.90963660793,4.0
+LOW,system4_xgboost_ppo,19491.596106992285,2.0
+LOW,system5_lstm_xgboost_ppo,19189.756106992274,1.0
+BASELINE,system1_round_robin,38789.14709991608,5.0
+BASELINE,system2_ml_only_xgboost,34310.88967665563,3.0
+BASELINE,system3_rl_only_ppo,36964.24709991608,4.0
+BASELINE,system4_xgboost_ppo,30652.989676655612,2.0
+BASELINE,system5_lstm_xgboost_ppo,30167.889676655606,1.0
+HIGH,system1_round_robin,52675.891229890905,5.0
+HIGH,system2_ml_only_xgboost,46854.15657965232,3.0
+HIGH,system3_rl_only_ppo,50242.691229890894,4.0
+HIGH,system4_xgboost_ppo,41976.9565796523,2.0
+HIGH,system5_lstm_xgboost_ppo,41330.15657965232,1.0

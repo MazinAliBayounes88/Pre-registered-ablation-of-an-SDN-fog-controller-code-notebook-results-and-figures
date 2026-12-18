@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper (and this repository)."
+title: "Energy-Efficient and Security-Aware SDN-Fog Load Balancing: A Pre-Registered Ablation Study with a Closed-Form Node-Activation Bound and OpenFlow Validation"
+type: software
+version: "v9"
+date-released: "2026-12-18"        # date this package was assembled; change it to the release date you choose
+authors:
+  - given-names: "Mazin Ali"
+    family-names: "Bayounes"
+    orcid: "https://orcid.org/0009-0001-9478-3901"
+    affiliation: "Department of Computer Science, Faculty of Computing and Information Technology, King Abdulaziz University, Jeddah, Saudi Arabia"
+  - given-names: "Abdullah Marish"
+    family-names: "Ali"
+    affiliation: "Department of Computer Science, Faculty of Computing and Information Technology, King Abdulaziz University, Jeddah, Saudi Arabia"
+# repository-code: "https://github.com/MazinAliBayounes88/<repository-name>"   # TODO: fill in once the repository exists
+# doi: "10.5281/zenodo.XXXXXXX"                                                # optional: after archiving a release on Zenodo
+# license: "MIT"                                                               # TODO: only after you have chosen a licence (see LICENSE_CHOICE.md)
+abstract: "Trace-driven simulator of an SDN-fog controller (flow detector, LSTM forecaster, PPO node-activation policy) with eight system variants, 2,880 main-sweep runs over 30 seeds, a hash-stamped pre-registration, a closed-form node-activation rule, and an ns-3 / OFSwitch13 OpenFlow validation. Includes the Colab notebook, the frozen result files, the analysis scripts and the figures of the paper."
+keywords: [SDN, fog computing, load balancing, energy efficiency, reinforcement learning, DDoS mitigation, pre-registration, OpenFlow, ns-3]
